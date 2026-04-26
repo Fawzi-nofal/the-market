@@ -1,0 +1,8 @@
+{
+  "seo": { "homeTitle": "The Market — מכולת טרייה" },
+  "banner": { "tag": "טרי היום", "title": "תוצרת אורגנית טרייה", "subtitle": "מחוות מקומיות עד הדלת תוך פחות משעתיים", "cta": "קנה עכשיו" },
+  "home": { "featuredProducts": "מוצרים מומלצים" },
+  "categories": { "all": "הכל", "vegetables": "ירקות", "fruits": "פירות", "dairy": "חלב", "meat": "בשר", "bakery": "מאפים", "beverages": "משקאות" },
+  "product": { "organic": "אורגני", "outOfStock": "אזל המלאי" },
+  "footer": { "rights": "כל הזכויות שמורות" }
+}

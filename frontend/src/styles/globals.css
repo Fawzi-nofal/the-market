@@ -1,0 +1,16 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f0f7ff;
+  color: #1a1a2e;
+}
+
+html[lang="he"], html[lang="ar"] {
+  font-family: 'Noto Sans Hebrew', 'Noto Sans Arabic', sans-serif;
+}
+
+a { text-decoration: none; color: inherit; }
+input, button, select, textarea { font-family: inherit; }
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }

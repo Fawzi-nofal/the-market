@@ -1,0 +1,8 @@
+{
+  "seo": { "homeTitle": "The Market — بقالة طازجة" },
+  "banner": { "tag": "طازج اليوم", "title": "منتجات عضوية طازجة", "subtitle": "من المزارع المحلية إلى بابك في أقل من ساعتين", "cta": "تسوق الآن" },
+  "home": { "featuredProducts": "المنتجات المميزة" },
+  "categories": { "all": "الكل", "vegetables": "خضراوات", "fruits": "فواكه", "dairy": "ألبان", "meat": "لحوم", "bakery": "مخبوزات", "beverages": "مشروبات" },
+  "product": { "organic": "عضوي", "outOfStock": "نفد المخزون" },
+  "footer": { "rights": "جميع الحقوق محفوظة" }
+}

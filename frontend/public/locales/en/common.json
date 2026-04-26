@@ -1,0 +1,8 @@
+{
+  "seo": { "homeTitle": "The Market — Fresh Groceries" },
+  "banner": { "tag": "Fresh Today", "title": "Fresh Organic Produce", "subtitle": "From local farms to your door in under 2 hours", "cta": "Shop Now" },
+  "home": { "featuredProducts": "Featured Products" },
+  "categories": { "all": "All", "vegetables": "Vegetables", "fruits": "Fruits", "dairy": "Dairy", "meat": "Meat", "bakery": "Bakery", "beverages": "Beverages" },
+  "product": { "organic": "Organic", "outOfStock": "Out of stock" },
+  "footer": { "rights": "All rights reserved" }
+}
